@@ -1,0 +1,1045 @@
+Date,Year,Quarter,Week_Num,Product,Base_PO_Before_Events,Retailer_PO_After_Events,Event_Remark
+4/1/21,2021,Q1,1,Headphones,127,127,
+11/1/21,2021,Q1,2,Headphones,116,116,
+18/1/21,2021,Q1,3,Headphones,131,131,
+25/1/21,2021,Q1,4,Headphones,110,110,
+1/2/21,2021,Q1,5,Headphones,127,177,Chinese New Year
+8/2/21,2021,Q1,6,Headphones,120,162,Chinese New Year
+15/2/21,2021,Q1,7,Headphones,128,162,Valentine's Day
+22/2/21,2021,Q1,8,Headphones,121,121,
+1/3/21,2021,Q1,9,Headphones,131,131,
+8/3/21,2021,Q1,10,Headphones,121,121,
+15/3/21,2021,Q1,11,Headphones,135,135,
+22/3/21,2021,Q1,12,Headphones,128,207,IT Show
+29/3/21,2021,Q1,13,Headphones,123,123,
+5/4/21,2021,Q2,14,Headphones,132,132,
+12/4/21,2021,Q2,15,Headphones,119,119,
+19/4/21,2021,Q2,16,Headphones,126,126,
+26/4/21,2021,Q2,17,Headphones,125,125,
+3/5/21,2021,Q2,18,Headphones,139,139,
+10/5/21,2021,Q2,19,Headphones,117,117,
+17/5/21,2021,Q2,20,Headphones,114,114,
+24/5/21,2021,Q2,21,Headphones,125,125,
+31/5/21,2021,Q2,22,Headphones,129,129,
+7/6/21,2021,Q2,23,Headphones,118,118,
+14/6/21,2021,Q2,24,Headphones,112,112,
+21/6/21,2021,Q2,25,Headphones,123,123,
+28/6/21,2021,Q2,26,Headphones,122,122,
+5/7/21,2021,Q3,27,Headphones,124,124,
+12/7/21,2021,Q3,28,Headphones,123,123,
+19/7/21,2021,Q3,29,Headphones,122,122,
+26/7/21,2021,Q3,30,Headphones,126,177,Bose QuietComfort 45 launch
+2/8/21,2021,Q3,31,Headphones,122,185,Bose QuietComfort 45 launch
+9/8/21,2021,Q3,32,Headphones,107,165,Bose QuietComfort 45 launch
+16/8/21,2021,Q3,33,Headphones,115,173,Bose QuietComfort 45 launch
+23/8/21,2021,Q3,34,Headphones,130,130,
+30/8/21,2021,Q3,35,Headphones,126,193,COMEX
+6/9/21,2021,Q3,36,Headphones,119,119,
+13/9/21,2021,Q3,37,Headphones,123,123,
+20/9/21,2021,Q3,38,Headphones,124,124,
+27/9/21,2021,Q3,39,Headphones,115,115,
+4/10/21,2021,Q4,40,Headphones,121,121,
+11/10/21,2021,Q4,41,Headphones,131,131,
+18/10/21,2021,Q4,42,Headphones,123,123,
+25/10/21,2021,Q4,43,Headphones,115,115,
+1/11/21,2021,Q4,44,Headphones,118,118,
+8/11/21,2021,Q4,45,Headphones,127,230,11.11 Sales
+15/11/21,2021,Q4,46,Headphones,127,127,
+22/11/21,2021,Q4,47,Headphones,124,215,Black Friday / Cyber Monday
+29/11/21,2021,Q4,48,Headphones,124,124,
+6/12/21,2021,Q4,49,Headphones,125,125,
+13/12/21,2021,Q4,50,Headphones,119,119,
+20/12/21,2021,Q4,51,Headphones,133,187,Christmas Sales
+27/12/21,2021,Q4,52,Headphones,130,130,
+3/1/22,2022,Q1,1,Headphones,130,130,
+10/1/22,2022,Q1,2,Headphones,130,130,
+17/1/22,2022,Q1,3,Headphones,126,126,
+24/1/22,2022,Q1,4,Headphones,127,127,
+31/1/22,2022,Q1,5,Headphones,117,155,Chinese New Year
+7/2/22,2022,Q1,6,Headphones,132,183,Chinese New Year
+14/2/22,2022,Q1,7,Headphones,140,176,Valentine's Day
+21/2/22,2022,Q1,8,Headphones,122,122,
+28/2/22,2022,Q1,9,Headphones,128,128,
+7/3/22,2022,Q1,10,Headphones,123,123,
+14/3/22,2022,Q1,11,Headphones,128,128,
+21/3/22,2022,Q1,12,Headphones,137,209,IT Show
+28/3/22,2022,Q1,13,Headphones,134,134,
+4/4/22,2022,Q2,14,Headphones,126,126,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+11/4/22,2022,Q2,15,Headphones,112,112,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+18/4/22,2022,Q2,16,Headphones,120,120,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+25/4/22,2022,Q2,17,Headphones,124,124,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+2/5/22,2022,Q2,18,Headphones,121,121,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+9/5/22,2022,Q2,19,Headphones,124,124,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+16/5/22,2022,Q2,20,Headphones,124,124,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+23/5/22,2022,Q2,21,Headphones,133,133,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+30/5/22,2022,Q2,22,Headphones,128,128,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+6/6/22,2022,Q2,23,Headphones,124,124,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+13/6/22,2022,Q2,24,Headphones,132,132,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+20/6/22,2022,Q2,25,Headphones,115,115,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+27/6/22,2022,Q2,26,Headphones,116,116,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+4/7/22,2022,Q3,27,Headphones,129,116,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+11/7/22,2022,Q3,28,Headphones,111,100,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+18/7/22,2022,Q3,29,Headphones,125,112,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+25/7/22,2022,Q3,30,Headphones,129,116,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+1/8/22,2022,Q3,31,Headphones,137,123,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+8/8/22,2022,Q3,32,Headphones,144,130,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+15/8/22,2022,Q3,33,Headphones,124,112,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+22/8/22,2022,Q3,34,Headphones,112,101,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+29/8/22,2022,Q3,35,Headphones,122,164,COMEX; Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+5/9/22,2022,Q3,36,Headphones,115,104,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+12/9/22,2022,Q3,37,Headphones,128,115,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+19/9/22,2022,Q3,38,Headphones,118,106,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+26/9/22,2022,Q3,39,Headphones,106,95,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+3/10/22,2022,Q4,40,Headphones,122,122,
+10/10/22,2022,Q4,41,Headphones,126,126,
+17/10/22,2022,Q4,42,Headphones,141,141,
+24/10/22,2022,Q4,43,Headphones,128,128,
+31/10/22,2022,Q4,44,Headphones,135,135,
+7/11/22,2022,Q4,45,Headphones,118,201,11.11 Sales
+14/11/22,2022,Q4,46,Headphones,145,145,
+21/11/22,2022,Q4,47,Headphones,135,223,Black Friday / Cyber Monday
+28/11/22,2022,Q4,48,Headphones,132,132,
+5/12/22,2022,Q4,49,Headphones,128,128,
+12/12/22,2022,Q4,50,Headphones,130,130,
+19/12/22,2022,Q4,51,Headphones,126,177,Christmas Sales
+26/12/22,2022,Q4,52,Headphones,128,128,
+2/1/23,2023,Q1,1,Headphones,118,118,
+9/1/23,2023,Q1,2,Headphones,118,118,
+16/1/23,2023,Q1,3,Headphones,130,130,
+23/1/23,2023,Q1,4,Headphones,131,131,
+30/1/23,2023,Q1,5,Headphones,132,178,Chinese New Year
+6/2/23,2023,Q1,6,Headphones,127,172,Chinese New Year
+13/2/23,2023,Q1,7,Headphones,143,172,Valentine's Day
+20/2/23,2023,Q1,8,Headphones,121,121,
+27/2/23,2023,Q1,9,Headphones,145,145,
+6/3/23,2023,Q1,10,Headphones,146,146,
+13/3/23,2023,Q1,11,Headphones,131,131,
+20/3/23,2023,Q1,12,Headphones,129,205,IT Show
+27/3/23,2023,Q1,13,Headphones,124,124,
+3/4/23,2023,Q2,14,Headphones,119,119,
+10/4/23,2023,Q2,15,Headphones,123,123,
+17/4/23,2023,Q2,16,Headphones,124,124,
+24/4/23,2023,Q2,17,Headphones,137,137,
+1/5/23,2023,Q2,18,Headphones,130,130,
+8/5/23,2023,Q2,19,Headphones,124,124,
+15/5/23,2023,Q2,20,Headphones,118,118,
+22/5/23,2023,Q2,21,Headphones,114,114,
+29/5/23,2023,Q2,22,Headphones,116,116,
+5/6/23,2023,Q2,23,Headphones,120,120,
+12/6/23,2023,Q2,24,Headphones,130,130,
+19/6/23,2023,Q2,25,Headphones,122,122,
+26/6/23,2023,Q2,26,Headphones,125,125,
+3/7/23,2023,Q3,27,Headphones,123,123,
+10/7/23,2023,Q3,28,Headphones,129,129,
+17/7/23,2023,Q3,29,Headphones,123,123,
+24/7/23,2023,Q3,30,Headphones,118,156,Bose QuietComfort (2023) launch
+31/7/23,2023,Q3,31,Headphones,125,176,Bose QuietComfort (2023) launch
+7/8/23,2023,Q3,32,Headphones,114,153,Bose QuietComfort (2023) launch
+14/8/23,2023,Q3,33,Headphones,124,180,Bose QuietComfort (2023) launch
+21/8/23,2023,Q3,34,Headphones,115,165,Bose QuietComfort (2023) launch
+28/8/23,2023,Q3,35,Headphones,117,170,COMEX
+4/9/23,2023,Q3,36,Headphones,116,116,
+11/9/23,2023,Q3,37,Headphones,104,104,
+18/9/23,2023,Q3,38,Headphones,120,120,
+25/9/23,2023,Q3,39,Headphones,113,113,
+2/10/23,2023,Q4,40,Headphones,124,124,
+9/10/23,2023,Q4,41,Headphones,121,121,
+16/10/23,2023,Q4,42,Headphones,128,177,Bose QuietComfort Ultra Headphones launch
+23/10/23,2023,Q4,43,Headphones,117,153,Bose QuietComfort Ultra Headphones launch
+30/10/23,2023,Q4,44,Headphones,120,165,Bose QuietComfort Ultra Headphones launch
+6/11/23,2023,Q4,45,Headphones,120,280,11.11 Sales; Bose QuietComfort Ultra Headphones launch
+13/11/23,2023,Q4,46,Headphones,122,122,
+20/11/23,2023,Q4,47,Headphones,137,222,Black Friday / Cyber Monday
+27/11/23,2023,Q4,48,Headphones,130,130,
+4/12/23,2023,Q4,49,Headphones,121,121,
+11/12/23,2023,Q4,50,Headphones,130,130,
+18/12/23,2023,Q4,51,Headphones,131,185,Christmas Sales
+25/12/23,2023,Q4,52,Headphones,129,129,
+1/1/24,2024,Q1,0,Headphones,133,133,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+8/1/24,2024,Q1,1,Headphones,138,138,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+15/1/24,2024,Q1,2,Headphones,132,132,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+22/1/24,2024,Q1,3,Headphones,134,134,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+29/1/24,2024,Q1,4,Headphones,132,132,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+5/2/24,2024,Q1,5,Headphones,135,180,Chinese New Year; OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+12/2/24,2024,Q1,6,Headphones,149,204,Chinese New Year; OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+19/2/24,2024,Q1,7,Headphones,127,154,Valentine's Day; OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+26/2/24,2024,Q1,8,Headphones,125,125,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+4/3/24,2024,Q1,9,Headphones,143,143,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+11/3/24,2024,Q1,10,Headphones,136,136,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+18/3/24,2024,Q1,11,Headphones,138,138,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+25/3/24,2024,Q1,12,Headphones,120,196,IT Show; OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+1/4/24,2024,Q2,13,Headphones,131,118,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+8/4/24,2024,Q2,14,Headphones,119,107,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+15/4/24,2024,Q2,15,Headphones,130,117,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+22/4/24,2024,Q2,16,Headphones,125,112,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+29/4/24,2024,Q2,17,Headphones,125,112,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+6/5/24,2024,Q2,18,Headphones,139,125,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+13/5/24,2024,Q2,19,Headphones,125,112,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+20/5/24,2024,Q2,20,Headphones,128,115,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+27/5/24,2024,Q2,21,Headphones,128,115,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+3/6/24,2024,Q2,22,Headphones,122,110,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+10/6/24,2024,Q2,23,Headphones,111,100,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+17/6/24,2024,Q2,24,Headphones,127,114,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+24/6/24,2024,Q2,25,Headphones,111,100,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+1/7/24,2024,Q3,26,Headphones,125,125,
+8/7/24,2024,Q3,27,Headphones,119,119,
+15/7/24,2024,Q3,28,Headphones,137,137,
+22/7/24,2024,Q3,29,Headphones,140,140,
+29/7/24,2024,Q3,30,Headphones,129,129,
+5/8/24,2024,Q3,31,Headphones,139,139,
+12/8/24,2024,Q3,32,Headphones,128,128,
+19/8/24,2024,Q3,33,Headphones,131,131,
+26/8/24,2024,Q3,34,Headphones,121,121,
+2/9/24,2024,Q3,35,Headphones,124,185,COMEX
+9/9/24,2024,Q3,36,Headphones,114,114,
+16/9/24,2024,Q3,37,Headphones,121,121,
+23/9/24,2024,Q3,38,Headphones,129,129,
+30/9/24,2024,Q3,39,Headphones,129,129,
+7/10/24,2024,Q4,40,Headphones,117,117,
+14/10/24,2024,Q4,41,Headphones,130,130,
+21/10/24,2024,Q4,42,Headphones,121,121,
+28/10/24,2024,Q4,43,Headphones,126,126,
+4/11/24,2024,Q4,44,Headphones,143,143,
+11/11/24,2024,Q4,45,Headphones,126,234,11.11 Sales
+18/11/24,2024,Q4,46,Headphones,122,122,
+25/11/24,2024,Q4,47,Headphones,135,228,Black Friday / Cyber Monday
+2/12/24,2024,Q4,48,Headphones,115,115,
+9/12/24,2024,Q4,49,Headphones,136,136,
+16/12/24,2024,Q4,50,Headphones,135,135,
+23/12/24,2024,Q4,51,Headphones,138,201,Christmas Sales
+30/12/24,2024,Q4,52,Headphones,119,119,
+6/1/25,2025,Q1,1,Headphones,127,127,
+13/1/25,2025,Q1,2,Headphones,137,137,
+20/1/25,2025,Q1,3,Headphones,145,145,
+27/1/25,2025,Q1,4,Headphones,140,140,
+3/2/25,2025,Q1,5,Headphones,141,190,Chinese New Year
+10/2/25,2025,Q1,6,Headphones,136,182,Chinese New Year
+17/2/25,2025,Q1,7,Headphones,134,160,Valentine's Day
+24/2/25,2025,Q1,8,Headphones,143,143,
+3/3/25,2025,Q1,9,Headphones,127,127,
+10/3/25,2025,Q1,10,Headphones,135,135,
+17/3/25,2025,Q1,11,Headphones,148,148,
+24/3/25,2025,Q1,12,Headphones,130,214,IT Show
+31/3/25,2025,Q1,13,Headphones,138,138,
+7/4/25,2025,Q2,14,Headphones,136,136,
+14/4/25,2025,Q2,15,Headphones,140,140,
+21/4/25,2025,Q2,16,Headphones,136,136,
+28/4/25,2025,Q2,17,Headphones,148,148,
+5/5/25,2025,Q2,18,Headphones,113,113,
+12/5/25,2025,Q2,19,Headphones,125,125,
+19/5/25,2025,Q2,20,Headphones,129,129,
+26/5/25,2025,Q2,21,Headphones,138,138,
+2/6/25,2025,Q2,22,Headphones,114,114,
+9/6/25,2025,Q2,23,Headphones,116,116,
+16/6/25,2025,Q2,24,Headphones,113,113,
+23/6/25,2025,Q2,25,Headphones,119,119,
+30/6/25,2025,Q2,26,Headphones,129,129,
+7/7/25,2025,Q3,27,Headphones,118,118,
+14/7/25,2025,Q3,28,Headphones,129,129,
+21/7/25,2025,Q3,29,Headphones,132,132,
+28/7/25,2025,Q3,30,Headphones,128,148,QuietComfort Ultra Headphones Gen 2 launch
+4/8/25,2025,Q3,31,Headphones,129,149,QuietComfort Ultra Headphones Gen 2 launch
+11/8/25,2025,Q3,32,Headphones,121,141,QuietComfort Ultra Headphones Gen 2 launch
+18/8/25,2025,Q3,33,Headphones,127,127,
+25/8/25,2025,Q3,34,Headphones,132,132,
+1/9/25,2025,Q3,35,Headphones,129,188,COMEX
+8/9/25,2025,Q3,36,Headphones,132,132,
+15/9/25,2025,Q3,37,Headphones,114,114,
+22/9/25,2025,Q3,38,Headphones,106,106,
+29/9/25,2025,Q3,39,Headphones,119,119,
+6/10/25,2025,Q4,40,Headphones,138,138,
+13/10/25,2025,Q4,41,Headphones,130,130,
+20/10/25,2025,Q4,42,Headphones,134,134,
+27/10/25,2025,Q4,43,Headphones,141,141,
+3/11/25,2025,Q4,44,Headphones,132,132,
+10/11/25,2025,Q4,45,Headphones,132,241,11.11 Sales
+17/11/25,2025,Q4,46,Headphones,127,127,
+24/11/25,2025,Q4,47,Headphones,122,199,Black Friday / Cyber Monday
+1/12/25,2025,Q4,48,Headphones,141,141,
+8/12/25,2025,Q4,49,Headphones,149,149,
+15/12/25,2025,Q4,50,Headphones,125,125,
+22/12/25,2025,Q4,51,Headphones,140,206,Christmas Sales
+29/12/25,2025,Q4,52,Headphones,141,141,
+4/1/21,2021,Q1,1,Speakers,92,92,
+11/1/21,2021,Q1,2,Speakers,83,83,
+18/1/21,2021,Q1,3,Speakers,100,100,
+25/1/21,2021,Q1,4,Speakers,91,91,
+1/2/21,2021,Q1,5,Speakers,91,115,Chinese New Year
+8/2/21,2021,Q1,6,Speakers,97,117,Chinese New Year
+15/2/21,2021,Q1,7,Speakers,93,104,Valentine's Day
+22/2/21,2021,Q1,8,Speakers,94,94,
+1/3/21,2021,Q1,9,Speakers,103,103,
+8/3/21,2021,Q1,10,Speakers,98,98,
+15/3/21,2021,Q1,11,Speakers,96,96,
+22/3/21,2021,Q1,12,Speakers,98,139,IT Show
+29/3/21,2021,Q1,13,Speakers,109,109,
+5/4/21,2021,Q2,14,Speakers,92,92,
+12/4/21,2021,Q2,15,Speakers,98,98,
+19/4/21,2021,Q2,16,Speakers,93,93,
+26/4/21,2021,Q2,17,Speakers,93,93,
+3/5/21,2021,Q2,18,Speakers,82,82,
+10/5/21,2021,Q2,19,Speakers,84,84,
+17/5/21,2021,Q2,20,Speakers,88,88,
+24/5/21,2021,Q2,21,Speakers,88,88,
+31/5/21,2021,Q2,22,Speakers,101,101,
+7/6/21,2021,Q2,23,Speakers,96,96,
+14/6/21,2021,Q2,24,Speakers,83,83,
+21/6/21,2021,Q2,25,Speakers,86,86,
+28/6/21,2021,Q2,26,Speakers,89,89,
+5/7/21,2021,Q3,27,Speakers,89,89,
+12/7/21,2021,Q3,28,Speakers,84,84,
+19/7/21,2021,Q3,29,Speakers,106,106,
+26/7/21,2021,Q3,30,Speakers,91,91,
+2/8/21,2021,Q3,31,Speakers,98,98,
+9/8/21,2021,Q3,32,Speakers,90,90,
+16/8/21,2021,Q3,33,Speakers,93,93,
+23/8/21,2021,Q3,34,Speakers,88,88,
+30/8/21,2021,Q3,35,Speakers,91,129,COMEX
+6/9/21,2021,Q3,36,Speakers,92,92,
+13/9/21,2021,Q3,37,Speakers,95,95,
+20/9/21,2021,Q3,38,Speakers,86,86,
+27/9/21,2021,Q3,39,Speakers,91,91,
+4/10/21,2021,Q4,40,Speakers,91,91,
+11/10/21,2021,Q4,41,Speakers,99,99,
+18/10/21,2021,Q4,42,Speakers,83,83,
+25/10/21,2021,Q4,43,Speakers,92,92,
+1/11/21,2021,Q4,44,Speakers,82,82,
+8/11/21,2021,Q4,45,Speakers,102,159,11.11 Sales
+15/11/21,2021,Q4,46,Speakers,86,86,
+22/11/21,2021,Q4,47,Speakers,92,147,Black Friday / Cyber Monday
+29/11/21,2021,Q4,48,Speakers,92,92,
+6/12/21,2021,Q4,49,Speakers,99,99,
+13/12/21,2021,Q4,50,Speakers,87,87,
+20/12/21,2021,Q4,51,Speakers,95,127,Christmas Sales
+27/12/21,2021,Q4,52,Speakers,97,97,
+3/1/22,2022,Q1,1,Speakers,99,99,
+10/1/22,2022,Q1,2,Speakers,97,97,
+17/1/22,2022,Q1,3,Speakers,91,91,
+24/1/22,2022,Q1,4,Speakers,106,106,
+31/1/22,2022,Q1,5,Speakers,91,117,Chinese New Year
+7/2/22,2022,Q1,6,Speakers,105,129,Chinese New Year
+14/2/22,2022,Q1,7,Speakers,98,108,Valentine's Day
+21/2/22,2022,Q1,8,Speakers,107,107,
+28/2/22,2022,Q1,9,Speakers,95,95,
+7/3/22,2022,Q1,10,Speakers,92,92,
+14/3/22,2022,Q1,11,Speakers,95,95,
+21/3/22,2022,Q1,12,Speakers,101,140,IT Show
+28/3/22,2022,Q1,13,Speakers,95,95,
+4/4/22,2022,Q2,14,Speakers,79,79,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+11/4/22,2022,Q2,15,Speakers,83,83,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+18/4/22,2022,Q2,16,Speakers,94,94,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+25/4/22,2022,Q2,17,Speakers,92,92,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+2/5/22,2022,Q2,18,Speakers,91,91,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+9/5/22,2022,Q2,19,Speakers,91,91,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+16/5/22,2022,Q2,20,Speakers,93,93,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+23/5/22,2022,Q2,21,Speakers,86,86,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+30/5/22,2022,Q2,22,Speakers,95,95,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+6/6/22,2022,Q2,23,Speakers,94,94,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+13/6/22,2022,Q2,24,Speakers,103,103,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+20/6/22,2022,Q2,25,Speakers,88,88,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+27/6/22,2022,Q2,26,Speakers,83,83,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+4/7/22,2022,Q3,27,Speakers,85,76,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+11/7/22,2022,Q3,28,Speakers,87,78,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+18/7/22,2022,Q3,29,Speakers,91,82,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+25/7/22,2022,Q3,30,Speakers,93,84,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+1/8/22,2022,Q3,31,Speakers,91,82,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+8/8/22,2022,Q3,32,Speakers,86,77,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+15/8/22,2022,Q3,33,Speakers,95,86,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+22/8/22,2022,Q3,34,Speakers,86,77,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+29/8/22,2022,Q3,35,Speakers,91,114,COMEX; Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+5/9/22,2022,Q3,36,Speakers,91,82,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+12/9/22,2022,Q3,37,Speakers,91,82,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+19/9/22,2022,Q3,38,Speakers,97,87,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+26/9/22,2022,Q3,39,Speakers,97,87,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+3/10/22,2022,Q4,40,Speakers,93,93,
+10/10/22,2022,Q4,41,Speakers,97,97,
+17/10/22,2022,Q4,42,Speakers,81,81,
+24/10/22,2022,Q4,43,Speakers,88,88,
+31/10/22,2022,Q4,44,Speakers,89,89,
+7/11/22,2022,Q4,45,Speakers,108,173,11.11 Sales
+14/11/22,2022,Q4,46,Speakers,97,97,
+21/11/22,2022,Q4,47,Speakers,89,132,Black Friday / Cyber Monday
+28/11/22,2022,Q4,48,Speakers,87,87,
+5/12/22,2022,Q4,49,Speakers,90,90,
+12/12/22,2022,Q4,50,Speakers,95,95,
+19/12/22,2022,Q4,51,Speakers,95,131,Christmas Sales
+26/12/22,2022,Q4,52,Speakers,100,100,
+2/1/23,2023,Q1,1,Speakers,85,85,
+9/1/23,2023,Q1,2,Speakers,99,99,
+16/1/23,2023,Q1,3,Speakers,93,93,
+23/1/23,2023,Q1,4,Speakers,93,93,
+30/1/23,2023,Q1,5,Speakers,101,128,Chinese New Year
+6/2/23,2023,Q1,6,Speakers,88,105,Chinese New Year
+13/2/23,2023,Q1,7,Speakers,100,113,Valentine's Day
+20/2/23,2023,Q1,8,Speakers,94,94,
+27/2/23,2023,Q1,9,Speakers,91,91,
+6/3/23,2023,Q1,10,Speakers,103,103,
+13/3/23,2023,Q1,11,Speakers,101,101,
+20/3/23,2023,Q1,12,Speakers,96,139,IT Show
+27/3/23,2023,Q1,13,Speakers,97,97,
+3/4/23,2023,Q2,14,Speakers,96,96,
+10/4/23,2023,Q2,15,Speakers,97,97,
+17/4/23,2023,Q2,16,Speakers,92,92,
+24/4/23,2023,Q2,17,Speakers,88,88,
+1/5/23,2023,Q2,18,Speakers,104,104,
+8/5/23,2023,Q2,19,Speakers,109,109,
+15/5/23,2023,Q2,20,Speakers,91,91,
+22/5/23,2023,Q2,21,Speakers,81,81,
+29/5/23,2023,Q2,22,Speakers,91,91,
+5/6/23,2023,Q2,23,Speakers,90,90,
+12/6/23,2023,Q2,24,Speakers,85,85,
+19/6/23,2023,Q2,25,Speakers,94,94,
+26/6/23,2023,Q2,26,Speakers,95,95,
+3/7/23,2023,Q3,27,Speakers,95,95,
+10/7/23,2023,Q3,28,Speakers,93,93,
+17/7/23,2023,Q3,29,Speakers,97,97,
+24/7/23,2023,Q3,30,Speakers,82,82,
+31/7/23,2023,Q3,31,Speakers,93,93,
+7/8/23,2023,Q3,32,Speakers,90,90,
+14/8/23,2023,Q3,33,Speakers,103,103,
+21/8/23,2023,Q3,34,Speakers,101,101,
+28/8/23,2023,Q3,35,Speakers,95,125,COMEX
+4/9/23,2023,Q3,36,Speakers,92,92,
+11/9/23,2023,Q3,37,Speakers,89,89,
+18/9/23,2023,Q3,38,Speakers,91,91,
+25/9/23,2023,Q3,39,Speakers,85,85,
+2/10/23,2023,Q4,40,Speakers,94,94,
+9/10/23,2023,Q4,41,Speakers,96,96,
+16/10/23,2023,Q4,42,Speakers,86,86,
+23/10/23,2023,Q4,43,Speakers,87,87,
+30/10/23,2023,Q4,44,Speakers,100,100,
+6/11/23,2023,Q4,45,Speakers,82,134,11.11 Sales
+13/11/23,2023,Q4,46,Speakers,93,93,
+20/11/23,2023,Q4,47,Speakers,103,151,Black Friday / Cyber Monday
+27/11/23,2023,Q4,48,Speakers,101,101,
+4/12/23,2023,Q4,49,Speakers,101,101,
+11/12/23,2023,Q4,50,Speakers,101,101,
+18/12/23,2023,Q4,51,Speakers,99,130,Christmas Sales
+25/12/23,2023,Q4,52,Speakers,104,104,
+1/1/24,2024,Q1,0,Speakers,104,104,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+8/1/24,2024,Q1,1,Speakers,95,95,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+15/1/24,2024,Q1,2,Speakers,103,103,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+22/1/24,2024,Q1,3,Speakers,95,95,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+29/1/24,2024,Q1,4,Speakers,101,101,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+5/2/24,2024,Q1,5,Speakers,105,134,Chinese New Year; OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+12/2/24,2024,Q1,6,Speakers,94,112,Chinese New Year; OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+19/2/24,2024,Q1,7,Speakers,86,92,Valentine's Day; OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+26/2/24,2024,Q1,8,Speakers,95,95,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+4/3/24,2024,Q1,9,Speakers,99,99,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+11/3/24,2024,Q1,10,Speakers,107,107,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+18/3/24,2024,Q1,11,Speakers,94,94,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+25/3/24,2024,Q1,12,Speakers,107,156,IT Show; OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+1/4/24,2024,Q2,13,Speakers,99,89,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+8/4/24,2024,Q2,14,Speakers,100,90,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+15/4/24,2024,Q2,15,Speakers,100,90,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+22/4/24,2024,Q2,16,Speakers,89,80,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+29/4/24,2024,Q2,17,Speakers,95,86,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+6/5/24,2024,Q2,18,Speakers,94,85,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+13/5/24,2024,Q2,19,Speakers,88,79,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+20/5/24,2024,Q2,20,Speakers,85,76,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+27/5/24,2024,Q2,21,Speakers,98,88,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+3/6/24,2024,Q2,22,Speakers,92,83,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+10/6/24,2024,Q2,23,Speakers,93,84,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+17/6/24,2024,Q2,24,Speakers,79,71,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+24/6/24,2024,Q2,25,Speakers,87,78,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+1/7/24,2024,Q3,26,Speakers,98,98,
+8/7/24,2024,Q3,27,Speakers,89,89,
+15/7/24,2024,Q3,28,Speakers,88,88,
+22/7/24,2024,Q3,29,Speakers,97,97,
+29/7/24,2024,Q3,30,Speakers,94,94,
+5/8/24,2024,Q3,31,Speakers,97,97,
+12/8/24,2024,Q3,32,Speakers,95,95,
+19/8/24,2024,Q3,33,Speakers,98,98,
+26/8/24,2024,Q3,34,Speakers,83,83,
+2/9/24,2024,Q3,35,Speakers,99,137,COMEX
+9/9/24,2024,Q3,36,Speakers,81,81,
+16/9/24,2024,Q3,37,Speakers,93,93,
+23/9/24,2024,Q3,38,Speakers,98,98,
+30/9/24,2024,Q3,39,Speakers,103,103,
+7/10/24,2024,Q4,40,Speakers,101,101,
+14/10/24,2024,Q4,41,Speakers,95,95,
+21/10/24,2024,Q4,42,Speakers,98,98,
+28/10/24,2024,Q4,43,Speakers,92,92,
+4/11/24,2024,Q4,44,Speakers,109,109,
+11/11/24,2024,Q4,45,Speakers,93,148,11.11 Sales
+18/11/24,2024,Q4,46,Speakers,102,102,
+25/11/24,2024,Q4,47,Speakers,107,161,Black Friday / Cyber Monday
+2/12/24,2024,Q4,48,Speakers,104,104,
+9/12/24,2024,Q4,49,Speakers,104,104,
+16/12/24,2024,Q4,50,Speakers,103,103,
+23/12/24,2024,Q4,51,Speakers,90,113,Christmas Sales
+30/12/24,2024,Q4,52,Speakers,94,94,
+6/1/25,2025,Q1,1,Speakers,109,109,
+13/1/25,2025,Q1,2,Speakers,101,101,
+20/1/25,2025,Q1,3,Speakers,100,100,
+27/1/25,2025,Q1,4,Speakers,94,94,
+3/2/25,2025,Q1,5,Speakers,103,127,Chinese New Year
+10/2/25,2025,Q1,6,Speakers,93,110,Chinese New Year
+17/2/25,2025,Q1,7,Speakers,101,117,Valentine's Day
+24/2/25,2025,Q1,8,Speakers,107,107,
+3/3/25,2025,Q1,9,Speakers,102,102,
+10/3/25,2025,Q1,10,Speakers,102,102,
+17/3/25,2025,Q1,11,Speakers,96,96,
+24/3/25,2025,Q1,12,Speakers,98,141,IT Show
+31/3/25,2025,Q1,13,Speakers,105,105,
+7/4/25,2025,Q2,14,Speakers,96,96,
+14/4/25,2025,Q2,15,Speakers,103,103,
+21/4/25,2025,Q2,16,Speakers,103,103,
+28/4/25,2025,Q2,17,Speakers,103,103,
+5/5/25,2025,Q2,18,Speakers,97,97,
+12/5/25,2025,Q2,19,Speakers,91,91,
+19/5/25,2025,Q2,20,Speakers,89,89,
+26/5/25,2025,Q2,21,Speakers,98,98,
+2/6/25,2025,Q2,22,Speakers,102,102,
+9/6/25,2025,Q2,23,Speakers,87,87,
+16/6/25,2025,Q2,24,Speakers,96,96,
+23/6/25,2025,Q2,25,Speakers,90,90,
+30/6/25,2025,Q2,26,Speakers,95,95,
+7/7/25,2025,Q3,27,Speakers,94,94,
+14/7/25,2025,Q3,28,Speakers,93,93,
+21/7/25,2025,Q3,29,Speakers,98,98,
+28/7/25,2025,Q3,30,Speakers,93,93,
+4/8/25,2025,Q3,31,Speakers,97,97,
+11/8/25,2025,Q3,32,Speakers,92,92,
+18/8/25,2025,Q3,33,Speakers,87,87,
+25/8/25,2025,Q3,34,Speakers,83,83,
+1/9/25,2025,Q3,35,Speakers,94,128,COMEX
+8/9/25,2025,Q3,36,Speakers,93,93,
+15/9/25,2025,Q3,37,Speakers,101,101,
+22/9/25,2025,Q3,38,Speakers,77,77,
+29/9/25,2025,Q3,39,Speakers,103,103,
+6/10/25,2025,Q4,40,Speakers,97,97,
+13/10/25,2025,Q4,41,Speakers,94,94,
+20/10/25,2025,Q4,42,Speakers,108,108,
+27/10/25,2025,Q4,43,Speakers,97,97,
+3/11/25,2025,Q4,44,Speakers,111,111,
+10/11/25,2025,Q4,45,Speakers,100,165,11.11 Sales
+17/11/25,2025,Q4,46,Speakers,100,100,
+24/11/25,2025,Q4,47,Speakers,101,151,Black Friday / Cyber Monday
+1/12/25,2025,Q4,48,Speakers,106,106,
+8/12/25,2025,Q4,49,Speakers,107,107,
+15/12/25,2025,Q4,50,Speakers,99,99,
+22/12/25,2025,Q4,51,Speakers,108,140,Christmas Sales
+29/12/25,2025,Q4,52,Speakers,105,105,
+4/1/21,2021,Q1,1,True Wireless,166,166,
+11/1/21,2021,Q1,2,True Wireless,170,170,
+18/1/21,2021,Q1,3,True Wireless,172,172,
+25/1/21,2021,Q1,4,True Wireless,176,176,
+1/2/21,2021,Q1,5,True Wireless,151,220,Chinese New Year
+8/2/21,2021,Q1,6,True Wireless,161,225,Chinese New Year
+15/2/21,2021,Q1,7,True Wireless,165,212,Valentine's Day
+22/2/21,2021,Q1,8,True Wireless,174,174,
+1/3/21,2021,Q1,9,True Wireless,159,159,
+8/3/21,2021,Q1,10,True Wireless,180,180,
+15/3/21,2021,Q1,11,True Wireless,172,172,
+22/3/21,2021,Q1,12,True Wireless,149,236,IT Show
+29/3/21,2021,Q1,13,True Wireless,171,171,
+5/4/21,2021,Q2,14,True Wireless,162,162,
+12/4/21,2021,Q2,15,True Wireless,166,166,
+19/4/21,2021,Q2,16,True Wireless,149,149,
+26/4/21,2021,Q2,17,True Wireless,149,149,
+3/5/21,2021,Q2,18,True Wireless,165,165,
+10/5/21,2021,Q2,19,True Wireless,176,176,
+17/5/21,2021,Q2,20,True Wireless,156,156,
+24/5/21,2021,Q2,21,True Wireless,130,130,
+31/5/21,2021,Q2,22,True Wireless,139,139,
+7/6/21,2021,Q2,23,True Wireless,152,152,
+14/6/21,2021,Q2,24,True Wireless,159,159,
+21/6/21,2021,Q2,25,True Wireless,170,170,
+28/6/21,2021,Q2,26,True Wireless,146,146,
+5/7/21,2021,Q3,27,True Wireless,144,144,
+12/7/21,2021,Q3,28,True Wireless,163,163,
+19/7/21,2021,Q3,29,True Wireless,159,159,
+26/7/21,2021,Q3,30,True Wireless,179,179,
+2/8/21,2021,Q3,31,True Wireless,152,152,
+9/8/21,2021,Q3,32,True Wireless,184,184,
+16/8/21,2021,Q3,33,True Wireless,156,156,
+23/8/21,2021,Q3,34,True Wireless,159,159,
+30/8/21,2021,Q3,35,True Wireless,148,234,COMEX
+6/9/21,2021,Q3,36,True Wireless,150,150,
+13/9/21,2021,Q3,37,True Wireless,171,171,
+20/9/21,2021,Q3,38,True Wireless,145,145,
+27/9/21,2021,Q3,39,True Wireless,163,163,
+4/10/21,2021,Q4,40,True Wireless,182,182,
+11/10/21,2021,Q4,41,True Wireless,144,144,
+18/10/21,2021,Q4,42,True Wireless,163,163,
+25/10/21,2021,Q4,43,True Wireless,156,156,
+1/11/21,2021,Q4,44,True Wireless,169,169,
+8/11/21,2021,Q4,45,True Wireless,166,310,11.11 Sales
+15/11/21,2021,Q4,46,True Wireless,173,173,
+22/11/21,2021,Q4,47,True Wireless,170,288,Black Friday / Cyber Monday
+29/11/21,2021,Q4,48,True Wireless,184,184,
+6/12/21,2021,Q4,49,True Wireless,190,190,
+13/12/21,2021,Q4,50,True Wireless,175,175,
+20/12/21,2021,Q4,51,True Wireless,179,265,Christmas Sales
+27/12/21,2021,Q4,52,True Wireless,172,172,
+3/1/22,2022,Q1,1,True Wireless,179,179,
+10/1/22,2022,Q1,2,True Wireless,179,179,
+17/1/22,2022,Q1,3,True Wireless,180,180,
+24/1/22,2022,Q1,4,True Wireless,185,185,
+31/1/22,2022,Q1,5,True Wireless,167,233,Chinese New Year
+7/2/22,2022,Q1,6,True Wireless,176,256,Chinese New Year
+14/2/22,2022,Q1,7,True Wireless,178,237,Valentine's Day
+21/2/22,2022,Q1,8,True Wireless,164,164,
+28/2/22,2022,Q1,9,True Wireless,190,190,
+7/3/22,2022,Q1,10,True Wireless,168,168,
+14/3/22,2022,Q1,11,True Wireless,201,201,
+21/3/22,2022,Q1,12,True Wireless,174,296,IT Show
+28/3/22,2022,Q1,13,True Wireless,193,193,
+4/4/22,2022,Q2,14,True Wireless,167,167,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+11/4/22,2022,Q2,15,True Wireless,153,153,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+18/4/22,2022,Q2,16,True Wireless,165,165,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+25/4/22,2022,Q2,17,True Wireless,162,162,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+2/5/22,2022,Q2,18,True Wireless,175,175,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+9/5/22,2022,Q2,19,True Wireless,161,161,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+16/5/22,2022,Q2,20,True Wireless,166,166,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+23/5/22,2022,Q2,21,True Wireless,170,170,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+30/5/22,2022,Q2,22,True Wireless,150,150,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+6/6/22,2022,Q2,23,True Wireless,149,149,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+13/6/22,2022,Q2,24,True Wireless,174,174,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+20/6/22,2022,Q2,25,True Wireless,155,155,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+27/6/22,2022,Q2,26,True Wireless,164,164,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+4/7/22,2022,Q3,27,True Wireless,146,131,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+11/7/22,2022,Q3,28,True Wireless,173,156,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+18/7/22,2022,Q3,29,True Wireless,171,154,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+25/7/22,2022,Q3,30,True Wireless,167,242,Bose QuietComfort Earbuds II launch; Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+1/8/22,2022,Q3,31,True Wireless,158,226,Bose QuietComfort Earbuds II launch; Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+8/8/22,2022,Q3,32,True Wireless,172,254,Bose QuietComfort Earbuds II launch; Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+15/8/22,2022,Q3,33,True Wireless,182,263,Bose QuietComfort Earbuds II launch; Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+22/8/22,2022,Q3,34,True Wireless,159,143,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+29/8/22,2022,Q3,35,True Wireless,164,240,COMEX; Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+5/9/22,2022,Q3,36,True Wireless,161,145,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+12/9/22,2022,Q3,37,True Wireless,159,143,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+19/9/22,2022,Q3,38,True Wireless,154,139,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+26/9/22,2022,Q3,39,True Wireless,167,150,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+3/10/22,2022,Q4,40,True Wireless,168,168,
+10/10/22,2022,Q4,41,True Wireless,173,173,
+17/10/22,2022,Q4,42,True Wireless,177,177,
+24/10/22,2022,Q4,43,True Wireless,178,178,
+31/10/22,2022,Q4,44,True Wireless,155,155,
+7/11/22,2022,Q4,45,True Wireless,164,317,11.11 Sales
+14/11/22,2022,Q4,46,True Wireless,158,158,
+21/11/22,2022,Q4,47,True Wireless,168,285,Black Friday / Cyber Monday
+28/11/22,2022,Q4,48,True Wireless,176,176,
+5/12/22,2022,Q4,49,True Wireless,177,177,
+12/12/22,2022,Q4,50,True Wireless,179,179,
+19/12/22,2022,Q4,51,True Wireless,182,283,Christmas Sales
+26/12/22,2022,Q4,52,True Wireless,171,171,
+2/1/23,2023,Q1,1,True Wireless,144,144,
+9/1/23,2023,Q1,2,True Wireless,172,172,
+16/1/23,2023,Q1,3,True Wireless,185,185,
+23/1/23,2023,Q1,4,True Wireless,175,175,
+30/1/23,2023,Q1,5,True Wireless,179,254,Chinese New Year
+6/2/23,2023,Q1,6,True Wireless,186,265,Chinese New Year
+13/2/23,2023,Q1,7,True Wireless,183,232,Valentine's Day
+20/2/23,2023,Q1,8,True Wireless,184,184,
+27/2/23,2023,Q1,9,True Wireless,177,177,
+6/3/23,2023,Q1,10,True Wireless,167,167,
+13/3/23,2023,Q1,11,True Wireless,166,166,
+20/3/23,2023,Q1,12,True Wireless,170,293,IT Show
+27/3/23,2023,Q1,13,True Wireless,165,165,
+3/4/23,2023,Q2,14,True Wireless,173,173,
+10/4/23,2023,Q2,15,True Wireless,153,153,
+17/4/23,2023,Q2,16,True Wireless,165,165,
+24/4/23,2023,Q2,17,True Wireless,197,197,
+1/5/23,2023,Q2,18,True Wireless,184,184,
+8/5/23,2023,Q2,19,True Wireless,171,171,
+15/5/23,2023,Q2,20,True Wireless,171,171,
+22/5/23,2023,Q2,21,True Wireless,183,183,
+29/5/23,2023,Q2,22,True Wireless,159,159,
+5/6/23,2023,Q2,23,True Wireless,177,177,
+12/6/23,2023,Q2,24,True Wireless,155,155,
+19/6/23,2023,Q2,25,True Wireless,162,162,
+26/6/23,2023,Q2,26,True Wireless,149,149,
+3/7/23,2023,Q3,27,True Wireless,173,173,
+10/7/23,2023,Q3,28,True Wireless,166,166,
+17/7/23,2023,Q3,29,True Wireless,152,152,
+24/7/23,2023,Q3,30,True Wireless,146,212,Bose QuietComfort Ultra Earbuds launch
+31/7/23,2023,Q3,31,True Wireless,180,273,Bose QuietComfort Ultra Earbuds launch
+7/8/23,2023,Q3,32,True Wireless,181,259,Bose QuietComfort Ultra Earbuds launch
+14/8/23,2023,Q3,33,True Wireless,168,246,Bose QuietComfort Ultra Earbuds launch
+21/8/23,2023,Q3,34,True Wireless,158,227,Bose QuietComfort Ultra Earbuds launch
+28/8/23,2023,Q3,35,True Wireless,144,223,COMEX
+4/9/23,2023,Q3,36,True Wireless,158,158,
+11/9/23,2023,Q3,37,True Wireless,154,154,
+18/9/23,2023,Q3,38,True Wireless,162,162,
+25/9/23,2023,Q3,39,True Wireless,171,171,
+2/10/23,2023,Q4,40,True Wireless,173,173,
+9/10/23,2023,Q4,41,True Wireless,163,163,
+16/10/23,2023,Q4,42,True Wireless,186,186,
+23/10/23,2023,Q4,43,True Wireless,178,178,
+30/10/23,2023,Q4,44,True Wireless,187,187,
+6/11/23,2023,Q4,45,True Wireless,180,322,11.11 Sales
+13/11/23,2023,Q4,46,True Wireless,160,160,
+20/11/23,2023,Q4,47,True Wireless,158,287,Black Friday / Cyber Monday
+27/11/23,2023,Q4,48,True Wireless,185,185,
+4/12/23,2023,Q4,49,True Wireless,193,193,
+11/12/23,2023,Q4,50,True Wireless,173,173,
+18/12/23,2023,Q4,51,True Wireless,163,257,Christmas Sales
+25/12/23,2023,Q4,52,True Wireless,179,179,
+1/1/24,2024,Q1,0,True Wireless,173,173,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+8/1/24,2024,Q1,1,True Wireless,187,187,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+15/1/24,2024,Q1,2,True Wireless,170,170,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+22/1/24,2024,Q1,3,True Wireless,163,163,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+29/1/24,2024,Q1,4,True Wireless,175,175,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+5/2/24,2024,Q1,5,True Wireless,173,239,Chinese New Year; OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+12/2/24,2024,Q1,6,True Wireless,198,276,Chinese New Year; OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+19/2/24,2024,Q1,7,True Wireless,152,201,Valentine's Day; OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+26/2/24,2024,Q1,8,True Wireless,170,170,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+4/3/24,2024,Q1,9,True Wireless,195,195,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+11/3/24,2024,Q1,10,True Wireless,177,177,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+18/3/24,2024,Q1,11,True Wireless,194,194,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+25/3/24,2024,Q1,12,True Wireless,180,305,IT Show; OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+1/4/24,2024,Q2,13,True Wireless,169,152,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+8/4/24,2024,Q2,14,True Wireless,170,153,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+15/4/24,2024,Q2,15,True Wireless,142,128,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+22/4/24,2024,Q2,16,True Wireless,163,147,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+29/4/24,2024,Q2,17,True Wireless,178,160,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+6/5/24,2024,Q2,18,True Wireless,165,148,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+13/5/24,2024,Q2,19,True Wireless,181,163,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+20/5/24,2024,Q2,20,True Wireless,180,162,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+27/5/24,2024,Q2,21,True Wireless,171,154,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+3/6/24,2024,Q2,22,True Wireless,160,144,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+10/6/24,2024,Q2,23,True Wireless,175,158,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+17/6/24,2024,Q2,24,True Wireless,167,150,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+24/6/24,2024,Q2,25,True Wireless,165,148,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+1/7/24,2024,Q3,26,True Wireless,141,141,
+8/7/24,2024,Q3,27,True Wireless,155,155,
+15/7/24,2024,Q3,28,True Wireless,166,166,
+22/7/24,2024,Q3,29,True Wireless,156,156,
+29/7/24,2024,Q3,30,True Wireless,197,249,Bose QuietComfort Earbuds (2024) launch
+5/8/24,2024,Q3,31,True Wireless,162,203,Bose QuietComfort Earbuds (2024) launch
+12/8/24,2024,Q3,32,True Wireless,143,173,Bose QuietComfort Earbuds (2024) launch
+19/8/24,2024,Q3,33,True Wireless,153,194,Bose QuietComfort Earbuds (2024) launch
+26/8/24,2024,Q3,34,True Wireless,146,146,
+2/9/24,2024,Q3,35,True Wireless,155,244,COMEX
+9/9/24,2024,Q3,36,True Wireless,169,169,
+16/9/24,2024,Q3,37,True Wireless,148,148,
+23/9/24,2024,Q3,38,True Wireless,154,154,
+30/9/24,2024,Q3,39,True Wireless,164,164,
+7/10/24,2024,Q4,40,True Wireless,170,170,
+14/10/24,2024,Q4,41,True Wireless,181,181,
+21/10/24,2024,Q4,42,True Wireless,192,192,
+28/10/24,2024,Q4,43,True Wireless,186,186,
+4/11/24,2024,Q4,44,True Wireless,172,172,
+11/11/24,2024,Q4,45,True Wireless,184,335,11.11 Sales
+18/11/24,2024,Q4,46,True Wireless,199,199,
+25/11/24,2024,Q4,47,True Wireless,165,282,Black Friday / Cyber Monday
+2/12/24,2024,Q4,48,True Wireless,161,161,
+9/12/24,2024,Q4,49,True Wireless,183,183,
+16/12/24,2024,Q4,50,True Wireless,171,171,
+23/12/24,2024,Q4,51,True Wireless,172,259,Christmas Sales
+30/12/24,2024,Q4,52,True Wireless,170,170,
+6/1/25,2025,Q1,1,True Wireless,203,203,
+13/1/25,2025,Q1,2,True Wireless,180,180,
+20/1/25,2025,Q1,3,True Wireless,171,171,
+27/1/25,2025,Q1,4,True Wireless,169,169,
+3/2/25,2025,Q1,5,True Wireless,162,225,Chinese New Year
+10/2/25,2025,Q1,6,True Wireless,165,242,Chinese New Year
+17/2/25,2025,Q1,7,True Wireless,195,252,Valentine's Day
+24/2/25,2025,Q1,8,True Wireless,170,170,
+3/3/25,2025,Q1,9,True Wireless,187,187,
+10/3/25,2025,Q1,10,True Wireless,190,190,
+17/3/25,2025,Q1,11,True Wireless,175,175,
+24/3/25,2025,Q1,12,True Wireless,188,320,IT Show
+31/3/25,2025,Q1,13,True Wireless,175,175,
+7/4/25,2025,Q2,14,True Wireless,159,159,
+14/4/25,2025,Q2,15,True Wireless,158,158,
+21/4/25,2025,Q2,16,True Wireless,145,145,
+28/4/25,2025,Q2,17,True Wireless,176,176,
+5/5/25,2025,Q2,18,True Wireless,172,172,
+12/5/25,2025,Q2,19,True Wireless,179,179,
+19/5/25,2025,Q2,20,True Wireless,186,186,
+26/5/25,2025,Q2,21,True Wireless,190,190,
+2/6/25,2025,Q2,22,True Wireless,163,163,
+9/6/25,2025,Q2,23,True Wireless,181,181,
+16/6/25,2025,Q2,24,True Wireless,169,169,
+23/6/25,2025,Q2,25,True Wireless,162,162,
+30/6/25,2025,Q2,26,True Wireless,145,145,
+7/7/25,2025,Q3,27,True Wireless,153,153,
+14/7/25,2025,Q3,28,True Wireless,190,190,
+21/7/25,2025,Q3,29,True Wireless,174,174,
+28/7/25,2025,Q3,30,True Wireless,162,192,QuietComfort Ultra Earbuds Gen 2 launch
+4/8/25,2025,Q3,31,True Wireless,190,222,QuietComfort Ultra Earbuds Gen 2 launch
+11/8/25,2025,Q3,32,True Wireless,170,199,QuietComfort Ultra Earbuds Gen 2 launch
+18/8/25,2025,Q3,33,True Wireless,162,162,
+25/8/25,2025,Q3,34,True Wireless,167,167,
+1/9/25,2025,Q3,35,True Wireless,165,271,COMEX
+8/9/25,2025,Q3,36,True Wireless,174,174,
+15/9/25,2025,Q3,37,True Wireless,174,174,
+22/9/25,2025,Q3,38,True Wireless,173,173,
+29/9/25,2025,Q3,39,True Wireless,183,183,
+6/10/25,2025,Q4,40,True Wireless,180,180,
+13/10/25,2025,Q4,41,True Wireless,176,176,
+20/10/25,2025,Q4,42,True Wireless,196,196,
+27/10/25,2025,Q4,43,True Wireless,174,174,
+3/11/25,2025,Q4,44,True Wireless,191,191,
+10/11/25,2025,Q4,45,True Wireless,152,284,11.11 Sales
+17/11/25,2025,Q4,46,True Wireless,188,188,
+24/11/25,2025,Q4,47,True Wireless,180,326,Black Friday / Cyber Monday
+1/12/25,2025,Q4,48,True Wireless,179,179,
+8/12/25,2025,Q4,49,True Wireless,190,190,
+15/12/25,2025,Q4,50,True Wireless,176,176,
+22/12/25,2025,Q4,51,True Wireless,178,271,Christmas Sales
+29/12/25,2025,Q4,52,True Wireless,186,186,
+4/1/21,2021,Q1,1,Soundbars,50,50,
+11/1/21,2021,Q1,2,Soundbars,40,40,
+18/1/21,2021,Q1,3,Soundbars,44,44,
+25/1/21,2021,Q1,4,Soundbars,43,43,
+1/2/21,2021,Q1,5,Soundbars,44,53,Chinese New Year
+8/2/21,2021,Q1,6,Soundbars,37,44,Chinese New Year
+15/2/21,2021,Q1,7,Soundbars,47,52,Valentine's Day
+22/2/21,2021,Q1,8,Soundbars,53,53,
+1/3/21,2021,Q1,9,Soundbars,47,47,
+8/3/21,2021,Q1,10,Soundbars,51,51,
+15/3/21,2021,Q1,11,Soundbars,45,45,
+22/3/21,2021,Q1,12,Soundbars,50,66,IT Show
+29/3/21,2021,Q1,13,Soundbars,56,56,
+5/4/21,2021,Q2,14,Soundbars,45,45,
+12/4/21,2021,Q2,15,Soundbars,40,40,
+19/4/21,2021,Q2,16,Soundbars,43,43,
+26/4/21,2021,Q2,17,Soundbars,46,46,
+3/5/21,2021,Q2,18,Soundbars,46,46,
+10/5/21,2021,Q2,19,Soundbars,47,47,
+17/5/21,2021,Q2,20,Soundbars,39,39,
+24/5/21,2021,Q2,21,Soundbars,45,45,
+31/5/21,2021,Q2,22,Soundbars,48,48,
+7/6/21,2021,Q2,23,Soundbars,37,37,
+14/6/21,2021,Q2,24,Soundbars,40,40,
+21/6/21,2021,Q2,25,Soundbars,45,45,
+28/6/21,2021,Q2,26,Soundbars,52,52,
+5/7/21,2021,Q3,27,Soundbars,48,48,
+12/7/21,2021,Q3,28,Soundbars,45,45,
+19/7/21,2021,Q3,29,Soundbars,47,47,
+26/7/21,2021,Q3,30,Soundbars,47,47,
+2/8/21,2021,Q3,31,Soundbars,43,43,
+9/8/21,2021,Q3,32,Soundbars,41,41,
+16/8/21,2021,Q3,33,Soundbars,54,54,
+23/8/21,2021,Q3,34,Soundbars,46,46,
+30/8/21,2021,Q3,35,Soundbars,48,65,COMEX
+6/9/21,2021,Q3,36,Soundbars,46,46,
+13/9/21,2021,Q3,37,Soundbars,46,46,
+20/9/21,2021,Q3,38,Soundbars,46,46,
+27/9/21,2021,Q3,39,Soundbars,42,42,
+4/10/21,2021,Q4,40,Soundbars,45,45,
+11/10/21,2021,Q4,41,Soundbars,46,46,
+18/10/21,2021,Q4,42,Soundbars,45,45,
+25/10/21,2021,Q4,43,Soundbars,51,51,
+1/11/21,2021,Q4,44,Soundbars,40,40,
+8/11/21,2021,Q4,45,Soundbars,51,76,11.11 Sales
+15/11/21,2021,Q4,46,Soundbars,43,43,
+22/11/21,2021,Q4,47,Soundbars,52,76,Black Friday / Cyber Monday
+29/11/21,2021,Q4,48,Soundbars,51,51,
+6/12/21,2021,Q4,49,Soundbars,41,41,
+13/12/21,2021,Q4,50,Soundbars,48,48,
+20/12/21,2021,Q4,51,Soundbars,50,63,Christmas Sales
+27/12/21,2021,Q4,52,Soundbars,49,49,
+3/1/22,2022,Q1,1,Soundbars,48,48,
+10/1/22,2022,Q1,2,Soundbars,53,53,
+17/1/22,2022,Q1,3,Soundbars,53,53,
+24/1/22,2022,Q1,4,Soundbars,47,47,
+31/1/22,2022,Q1,5,Soundbars,41,48,Chinese New Year
+7/2/22,2022,Q1,6,Soundbars,44,53,Chinese New Year
+14/2/22,2022,Q1,7,Soundbars,46,49,Valentine's Day
+21/2/22,2022,Q1,8,Soundbars,50,50,
+28/2/22,2022,Q1,9,Soundbars,41,41,
+7/3/22,2022,Q1,10,Soundbars,56,56,
+14/3/22,2022,Q1,11,Soundbars,51,51,
+21/3/22,2022,Q1,12,Soundbars,48,68,IT Show
+28/3/22,2022,Q1,13,Soundbars,54,54,
+4/4/22,2022,Q2,14,Soundbars,46,46,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+11/4/22,2022,Q2,15,Soundbars,44,44,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+18/4/22,2022,Q2,16,Soundbars,47,47,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+25/4/22,2022,Q2,17,Soundbars,49,49,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+2/5/22,2022,Q2,18,Soundbars,46,46,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+9/5/22,2022,Q2,19,Soundbars,48,48,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+16/5/22,2022,Q2,20,Soundbars,44,44,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+23/5/22,2022,Q2,21,Soundbars,55,55,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+30/5/22,2022,Q2,22,Soundbars,51,51,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+6/6/22,2022,Q2,23,Soundbars,42,42,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+13/6/22,2022,Q2,24,Soundbars,49,49,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+20/6/22,2022,Q2,25,Soundbars,45,45,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+27/6/22,2022,Q2,26,Soundbars,44,44,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+4/7/22,2022,Q3,27,Soundbars,48,43,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+11/7/22,2022,Q3,28,Soundbars,52,47,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+18/7/22,2022,Q3,29,Soundbars,47,42,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+25/7/22,2022,Q3,30,Soundbars,42,38,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+1/8/22,2022,Q3,31,Soundbars,49,44,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+8/8/22,2022,Q3,32,Soundbars,49,44,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+15/8/22,2022,Q3,33,Soundbars,48,43,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+22/8/22,2022,Q3,34,Soundbars,41,37,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+29/8/22,2022,Q3,35,Soundbars,38,45,COMEX; Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+5/9/22,2022,Q3,36,Soundbars,43,39,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+12/9/22,2022,Q3,37,Soundbars,40,36,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+19/9/22,2022,Q3,38,Soundbars,49,44,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+26/9/22,2022,Q3,39,Soundbars,42,38,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+3/10/22,2022,Q4,40,Soundbars,49,49,
+10/10/22,2022,Q4,41,Soundbars,42,42,
+17/10/22,2022,Q4,42,Soundbars,53,53,
+24/10/22,2022,Q4,43,Soundbars,49,49,
+31/10/22,2022,Q4,44,Soundbars,54,54,
+7/11/22,2022,Q4,45,Soundbars,45,66,11.11 Sales
+14/11/22,2022,Q4,46,Soundbars,48,48,
+21/11/22,2022,Q4,47,Soundbars,54,79,Black Friday / Cyber Monday
+28/11/22,2022,Q4,48,Soundbars,58,58,
+5/12/22,2022,Q4,49,Soundbars,49,49,
+12/12/22,2022,Q4,50,Soundbars,56,56,
+19/12/22,2022,Q4,51,Soundbars,51,65,Christmas Sales
+26/12/22,2022,Q4,52,Soundbars,46,46,
+2/1/23,2023,Q1,1,Soundbars,50,50,
+9/1/23,2023,Q1,2,Soundbars,48,48,
+16/1/23,2023,Q1,3,Soundbars,43,43,
+23/1/23,2023,Q1,4,Soundbars,42,42,
+30/1/23,2023,Q1,5,Soundbars,53,63,Chinese New Year
+6/2/23,2023,Q1,6,Soundbars,40,48,Chinese New Year
+13/2/23,2023,Q1,7,Soundbars,49,50,Valentine's Day
+20/2/23,2023,Q1,8,Soundbars,43,43,
+27/2/23,2023,Q1,9,Soundbars,48,48,
+6/3/23,2023,Q1,10,Soundbars,51,51,
+13/3/23,2023,Q1,11,Soundbars,50,50,
+20/3/23,2023,Q1,12,Soundbars,53,69,IT Show
+27/3/23,2023,Q1,13,Soundbars,44,44,
+3/4/23,2023,Q2,14,Soundbars,48,48,
+10/4/23,2023,Q2,15,Soundbars,45,45,
+17/4/23,2023,Q2,16,Soundbars,47,47,
+24/4/23,2023,Q2,17,Soundbars,45,45,
+1/5/23,2023,Q2,18,Soundbars,43,43,
+8/5/23,2023,Q2,19,Soundbars,45,45,
+15/5/23,2023,Q2,20,Soundbars,42,42,
+22/5/23,2023,Q2,21,Soundbars,42,42,
+29/5/23,2023,Q2,22,Soundbars,42,42,
+5/6/23,2023,Q2,23,Soundbars,44,44,
+12/6/23,2023,Q2,24,Soundbars,47,47,
+19/6/23,2023,Q2,25,Soundbars,48,48,
+26/6/23,2023,Q2,26,Soundbars,37,37,
+3/7/23,2023,Q3,27,Soundbars,47,47,
+10/7/23,2023,Q3,28,Soundbars,55,55,
+17/7/23,2023,Q3,29,Soundbars,47,47,
+24/7/23,2023,Q3,30,Soundbars,49,62,Bose Smart Ultra Soundbar launch
+31/7/23,2023,Q3,31,Soundbars,39,51,Bose Smart Ultra Soundbar launch
+7/8/23,2023,Q3,32,Soundbars,51,66,Bose Smart Ultra Soundbar launch
+14/8/23,2023,Q3,33,Soundbars,41,53,Bose Smart Ultra Soundbar launch
+21/8/23,2023,Q3,34,Soundbars,45,60,Bose Smart Ultra Soundbar launch
+28/8/23,2023,Q3,35,Soundbars,50,63,COMEX
+4/9/23,2023,Q3,36,Soundbars,45,45,
+11/9/23,2023,Q3,37,Soundbars,37,37,
+18/9/23,2023,Q3,38,Soundbars,48,48,
+25/9/23,2023,Q3,39,Soundbars,48,48,
+2/10/23,2023,Q4,40,Soundbars,49,49,
+9/10/23,2023,Q4,41,Soundbars,43,43,
+16/10/23,2023,Q4,42,Soundbars,44,44,
+23/10/23,2023,Q4,43,Soundbars,42,42,
+30/10/23,2023,Q4,44,Soundbars,54,54,
+6/11/23,2023,Q4,45,Soundbars,52,79,11.11 Sales
+13/11/23,2023,Q4,46,Soundbars,54,54,
+20/11/23,2023,Q4,47,Soundbars,48,68,Black Friday / Cyber Monday
+27/11/23,2023,Q4,48,Soundbars,46,46,
+4/12/23,2023,Q4,49,Soundbars,52,52,
+11/12/23,2023,Q4,50,Soundbars,51,51,
+18/12/23,2023,Q4,51,Soundbars,44,53,Christmas Sales
+25/12/23,2023,Q4,52,Soundbars,48,48,
+1/1/24,2024,Q1,0,Soundbars,43,43,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+8/1/24,2024,Q1,1,Soundbars,46,46,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+15/1/24,2024,Q1,2,Soundbars,52,52,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+22/1/24,2024,Q1,3,Soundbars,48,48,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+29/1/24,2024,Q1,4,Soundbars,46,46,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+5/2/24,2024,Q1,5,Soundbars,46,53,Chinese New Year; OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+12/2/24,2024,Q1,6,Soundbars,45,52,Chinese New Year; OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+19/2/24,2024,Q1,7,Soundbars,53,55,Valentine's Day; OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+26/2/24,2024,Q1,8,Soundbars,50,50,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+4/3/24,2024,Q1,9,Soundbars,49,49,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+11/3/24,2024,Q1,10,Soundbars,52,52,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+18/3/24,2024,Q1,11,Soundbars,45,45,OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+25/3/24,2024,Q1,12,Soundbars,50,68,IT Show; OneFuture inconsistent fulfilment for ~1 month; retailer confidence weakened
+1/4/24,2024,Q2,13,Soundbars,49,44,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+8/4/24,2024,Q2,14,Soundbars,47,42,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+15/4/24,2024,Q2,15,Soundbars,45,40,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+22/4/24,2024,Q2,16,Soundbars,47,42,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+29/4/24,2024,Q2,17,Soundbars,41,37,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+6/5/24,2024,Q2,18,Soundbars,38,34,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+13/5/24,2024,Q2,19,Soundbars,51,46,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+20/5/24,2024,Q2,20,Soundbars,43,39,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+27/5/24,2024,Q2,21,Soundbars,45,40,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+3/6/24,2024,Q2,22,Soundbars,41,37,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+10/6/24,2024,Q2,23,Soundbars,46,41,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+17/6/24,2024,Q2,24,Soundbars,48,43,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+24/6/24,2024,Q2,25,Soundbars,48,43,Harvey Norman shelf space reduced; PO suppressed by 10% due to prior fulfilment inconsistency
+1/7/24,2024,Q3,26,Soundbars,54,54,
+8/7/24,2024,Q3,27,Soundbars,48,48,
+15/7/24,2024,Q3,28,Soundbars,53,53,
+22/7/24,2024,Q3,29,Soundbars,42,42,
+29/7/24,2024,Q3,30,Soundbars,46,56,Bose Smart Soundbar launch
+5/8/24,2024,Q3,31,Soundbars,49,62,Bose Smart Soundbar launch
+12/8/24,2024,Q3,32,Soundbars,46,58,Bose Smart Soundbar launch
+19/8/24,2024,Q3,33,Soundbars,48,58,Bose Smart Soundbar launch
+26/8/24,2024,Q3,34,Soundbars,47,47,
+2/9/24,2024,Q3,35,Soundbars,48,61,COMEX
+9/9/24,2024,Q3,36,Soundbars,47,47,
+16/9/24,2024,Q3,37,Soundbars,48,48,
+23/9/24,2024,Q3,38,Soundbars,49,49,
+30/9/24,2024,Q3,39,Soundbars,51,51,
+7/10/24,2024,Q4,40,Soundbars,50,50,
+14/10/24,2024,Q4,41,Soundbars,53,53,
+21/10/24,2024,Q4,42,Soundbars,40,40,
+28/10/24,2024,Q4,43,Soundbars,55,55,
+4/11/24,2024,Q4,44,Soundbars,51,51,
+11/11/24,2024,Q4,45,Soundbars,44,68,11.11 Sales
+18/11/24,2024,Q4,46,Soundbars,49,49,
+25/11/24,2024,Q4,47,Soundbars,54,80,Black Friday / Cyber Monday
+2/12/24,2024,Q4,48,Soundbars,50,50,
+9/12/24,2024,Q4,49,Soundbars,49,49,
+16/12/24,2024,Q4,50,Soundbars,44,44,
+23/12/24,2024,Q4,51,Soundbars,53,68,Christmas Sales
+30/12/24,2024,Q4,52,Soundbars,49,49,
+6/1/25,2025,Q1,1,Soundbars,52,52,
+13/1/25,2025,Q1,2,Soundbars,50,50,
+20/1/25,2025,Q1,3,Soundbars,55,55,
+27/1/25,2025,Q1,4,Soundbars,47,47,
+3/2/25,2025,Q1,5,Soundbars,55,66,Chinese New Year
+10/2/25,2025,Q1,6,Soundbars,49,56,Chinese New Year
+17/2/25,2025,Q1,7,Soundbars,52,57,Valentine's Day
+24/2/25,2025,Q1,8,Soundbars,54,54,
+3/3/25,2025,Q1,9,Soundbars,51,51,
+10/3/25,2025,Q1,10,Soundbars,61,61,
+17/3/25,2025,Q1,11,Soundbars,47,47,
+24/3/25,2025,Q1,12,Soundbars,58,82,IT Show
+31/3/25,2025,Q1,13,Soundbars,52,52,
+7/4/25,2025,Q2,14,Soundbars,50,50,
+14/4/25,2025,Q2,15,Soundbars,48,48,
+21/4/25,2025,Q2,16,Soundbars,42,42,
+28/4/25,2025,Q2,17,Soundbars,49,49,
+5/5/25,2025,Q2,18,Soundbars,50,50,
+12/5/25,2025,Q2,19,Soundbars,47,47,
+19/5/25,2025,Q2,20,Soundbars,42,42,
+26/5/25,2025,Q2,21,Soundbars,52,52,
+2/6/25,2025,Q2,22,Soundbars,45,45,
+9/6/25,2025,Q2,23,Soundbars,41,41,
+16/6/25,2025,Q2,24,Soundbars,45,45,
+23/6/25,2025,Q2,25,Soundbars,44,44,
+30/6/25,2025,Q2,26,Soundbars,45,45,
+7/7/25,2025,Q3,27,Soundbars,49,49,
+14/7/25,2025,Q3,28,Soundbars,48,48,
+21/7/25,2025,Q3,29,Soundbars,51,51,
+28/7/25,2025,Q3,30,Soundbars,46,46,
+4/8/25,2025,Q3,31,Soundbars,47,47,
+11/8/25,2025,Q3,32,Soundbars,45,45,
+18/8/25,2025,Q3,33,Soundbars,49,49,
+25/8/25,2025,Q3,34,Soundbars,57,57,
+1/9/25,2025,Q3,35,Soundbars,48,65,COMEX
+8/9/25,2025,Q3,36,Soundbars,45,45,
+15/9/25,2025,Q3,37,Soundbars,47,47,
+22/9/25,2025,Q3,38,Soundbars,37,37,
+29/9/25,2025,Q3,39,Soundbars,48,48,
+6/10/25,2025,Q4,40,Soundbars,57,57,
+13/10/25,2025,Q4,41,Soundbars,51,51,
+20/10/25,2025,Q4,42,Soundbars,49,49,
+27/10/25,2025,Q4,43,Soundbars,41,41,
+3/11/25,2025,Q4,44,Soundbars,49,49,
+10/11/25,2025,Q4,45,Soundbars,50,80,11.11 Sales
+17/11/25,2025,Q4,46,Soundbars,48,48,
+24/11/25,2025,Q4,47,Soundbars,53,74,Black Friday / Cyber Monday
+1/12/25,2025,Q4,48,Soundbars,55,55,
+8/12/25,2025,Q4,49,Soundbars,45,45,
+15/12/25,2025,Q4,50,Soundbars,59,59,
+22/12/25,2025,Q4,51,Soundbars,52,67,Christmas Sales
+29/12/25,2025,Q4,52,Soundbars,52,52,

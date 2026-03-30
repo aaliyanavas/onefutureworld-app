@@ -1,0 +1,13 @@
+Year,Quarter,Week_Num,Product,Forecast_PO,Event_Remark,Forecast_Horizon_Weeks
+2026,Q1,1,Headphones,188.84,,2
+2026,Q1,2,Headphones,246.54,,2
+2026,Q1,1,Soundbars,66.03,,5
+2026,Q1,2,Soundbars,81.92,,5
+2026,Q1,3,Soundbars,101.37,,5
+2026,Q1,4,Soundbars,126.93,,5
+2026,Q1,5,Soundbars,160.32,Chinese New Year,5
+2026,Q1,1,Speakers,143.24,,3
+2026,Q1,2,Speakers,183.93,,3
+2026,Q1,3,Speakers,234.15,,3
+2026,Q1,1,True Wireless,249.64,,2
+2026,Q1,2,True Wireless,327.63,,2
